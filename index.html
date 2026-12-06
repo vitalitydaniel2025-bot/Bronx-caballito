@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bronx Caballito · Indumentaria urbana en Av. Acoyte 619</title>
+<meta name="description" content="Tienda de ropa femenina y masculina en Caballito. Jeans, remeras, abrigos y nueva colección. Consultá stock y talles por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--concreto:#E3E5E7;--papel:#F6F6F4;--tinta:#101722;--calle:#F2C200;--gris:#5B6470;--linea:#C9CDD2;
+--display:'Anton','Impact','Arial Narrow',sans-serif;--texto:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texto);background:var(--papel);color:var(--tinta);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--calle);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;letter-spacing:.01em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.5rem;border:2px solid var(--tinta);background:var(--tinta);color:var(--papel);font:600 1rem var(--texto);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:var(--calle);color:var(--tinta)}
+.btn:active{transform:translateY(1px)}
+.btn.sec{background:transparent;color:var(--tinta)}
+.btn.sec:hover{background:var(--tinta);color:var(--papel)}
+.btn.wa{background:var(--calle);color:var(--tinta);border-color:var(--calle)}
+.btn.wa:hover{background:var(--tinta);color:var(--calle);border-color:var(--tinta)}
+
+/* Header */
+.top{background:var(--tinta);color:var(--papel);font-size:.9rem}
+.top .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;align-items:center;justify-content:space-between;padding:.7rem 0}
+.top a{text-decoration:none;border-bottom:1px solid #ffffff55}
+.top a:hover{border-color:var(--calle);color:var(--calle)}
+.badge{display:inline-flex;gap:.4rem;align-items:center;padding:.2rem .7rem;border-radius:99px;background:#ffffff1a;font-weight:600;white-space:nowrap}
+nav{position:sticky;top:0;z-index:10;background:var(--papel);border-bottom:2px solid var(--tinta)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-family:var(--display);font-size:1.7rem;text-transform:uppercase;text-decoration:none;letter-spacing:.02em}
+.logo span{background:var(--calle);padding:0 .3rem}
+nav .links{display:flex;gap:1.4rem;font-weight:500}
+nav .links a{text-decoration:none}
+nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--calle)}
+@media(max-width:720px){nav .links{display:none}}
+
+/* Hero */
+.hero{background:var(--concreto);border-bottom:2px solid var(--tinta);overflow:hidden}
+.hero .wrap{display:grid;gap:2rem;padding:3.5rem 0 4rem}
+.hero h1{font-size:clamp(2.8rem,10vw,6.6rem);max-width:12ch}
+.hero h1 mark{background:var(--calle);color:var(--tinta);padding:0 .15em}
+.hero p{font-size:1.15rem;max-width:46ch;color:#2b3440}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-weight:600;border-top:2px solid var(--tinta);padding-top:1rem}
+.hero-meta span{color:var(--gris);font-weight:500}
+@media(min-width:900px){.hero .wrap{padding:5.5rem 0 6rem}}
+
+/* Secciones */
+section{padding:4rem 0}
+.head{display:grid;gap:.6rem;margin-bottom:2.2rem;max-width:60ch}
+.head h2{font-size:clamp(2rem,6vw,3.6rem)}
+.head p{color:var(--gris)}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{display:flex;flex-direction:column;gap:.9rem;padding:1.5rem;background:#fff;border:2px solid var(--tinta);transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:6px 6px 0 var(--calle);transform:translate(-3px,-3px)}
+.card h3{font-size:1.7rem}
+.card p{color:#2b3440;flex:1}
+.pagos{display:flex;flex-wrap:wrap;gap:.4rem}
+.pagos span{font-size:.8rem;font-weight:600;padding:.2rem .6rem;border:1.5px solid var(--linea);background:var(--papel)}
+.card .btn{padding:.75rem 1rem;font-size:.95rem}
+
+/* Reseñas */
+.confianza{background:var(--tinta);color:var(--papel)}
+.confianza .head p{color:#b8bfc9}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-bottom:2rem}
+.score b{font-family:var(--display);font-size:5rem;font-weight:400;line-height:1;color:var(--calle)}
+.stars{color:var(--calle);font-size:1.5rem;letter-spacing:.1em}
+.score small{display:block;color:#b8bfc9}
+.reseñas{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.reseñas blockquote{padding:1.4rem;border:2px solid #ffffff33;display:flex;flex-direction:column;gap:.8rem}
+.reseñas cite{font-style:normal;font-weight:600;color:var(--calle)}
+.confianza .btn.sec{color:var(--papel);border-color:var(--papel);margin-top:2rem}
+.confianza .btn.sec:hover{background:var(--calle);color:var(--tinta);border-color:var(--calle)}
+
+/* Consultor */
+.consultor .wrap{display:grid;gap:2.5rem}
+@media(min-width:900px){.consultor .wrap{grid-template-columns:1fr 1.1fr;align-items:start}}
+form{display:grid;gap:1.1rem;padding:1.8rem;background:#fff;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--calle)}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:400 1rem var(--texto);padding:.8rem .9rem;border:2px solid var(--tinta);background:var(--papel);color:var(--tinta);width:100%;border-radius:0}
+textarea{min-height:90px;resize:vertical}
+.talles{display:flex;flex-wrap:wrap;gap:.5rem}
+.talles input{position:absolute;opacity:0;width:0;height:0}
+.talles label{display:block;cursor:pointer}
+.talles span{display:block;padding:.55rem .9rem;border:2px solid var(--tinta);font-weight:600;min-width:3rem;text-align:center}
+.talles span.largo{padding-inline:1rem}
+.talles input:checked+span{background:var(--tinta);color:var(--calle)}
+.talles input:focus-visible+span{outline:3px solid var(--calle);outline-offset:2px}
+.error{color:#b3261e;font-weight:600;font-size:.9rem;min-height:1.2em}
+.pasos{list-style:none;display:grid;gap:1rem;margin-top:1.5rem}
+.pasos li{padding-left:1rem;border-left:4px solid var(--calle)}
+.pasos strong{display:block}
+
+/* Footer */
+footer{background:var(--concreto);border-top:2px solid var(--tinta);padding:3.5rem 0 2rem}
+footer .cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+footer h3{font-size:1.4rem;margin-bottom:.7rem}
+footer .cta{margin-top:1rem}
+footer .legal{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--linea);color:var(--gris);font-size:.85rem}
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:20;display:none}
+@media(max-width:720px){.fab{display:inline-flex;box-shadow:0 4px 0 var(--tinta)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a id="dirTop" href="#" target="_blank" rel="noopener"></a>
+    <span id="horTop"></span>
+    <span class="badge" id="estado" role="status">Verificando horario…</span>
+    <a id="resTop" href="#" target="_blank" rel="noopener">★ 4.8 en Google</a>
+  </div>
+</div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio" id="logo"></a>
+    <div class="links">
+      <a href="#colecciones">Colecciones</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#consultor">Consultar stock</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a class="btn wa" id="navWa" href="#" target="_blank" rel="noopener" style="padding:.6rem 1rem">WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <h1>Estilo urbano y tendencias de temporada en el <mark>corazón de Caballito</mark></h1>
+    <p>Indumentaria femenina y masculina con atención personalizada. Vení a probarte, te ayudamos a elegir el talle y el look.</p>
+    <div class="cta">
+      <a class="btn" href="#consultor">Consultar stock y talles</a>
+      <a class="btn sec" id="heroCat" href="#" target="_blank" rel="noopener">Ver catálogo en WhatsApp</a>
+    </div>
+    <div class="hero-meta">
+      <div><span>Local</span><br><b id="heroDir"></b></div>
+      <div><span>Atendemos</span><br><b>Lunes a sábados</b></div>
+      <div><span>Google</span><br><b>4.8 ★ · +67 reseñas</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="colecciones">
+  <div class="wrap">
+    <div class="head">
+      <h2>Colecciones</h2>
+      <p>Elegí una línea y escribinos: te confirmamos disponibilidad y talles en el momento.</p>
+    </div>
+    <div class="grid" id="categorias"></div>
+  </div>
+</section>
+
+<section class="confianza" id="resenas">
+  <div class="wrap">
+    <div class="head">
+      <h2>Lo que dicen en Caballito</h2>
+      <p>Calidad de las prendas, buenos precios y atención en el local.</p>
+    </div>
+    <div class="score">
+      <b>4.8</b>
+      <div><div class="stars" aria-label="5 estrellas">★★★★★</div><small>Google Maps · +67 reseñas</small></div>
+    </div>
+    <div class="reseñas">
+      <blockquote><div class="stars" aria-hidden="true">★★★★★</div><p>Muy buena calidad en los jeans y la atención es excelente. Me ayudaron a encontrar el talle justo sin apuro.</p><cite>Cliente de Caballito</cite></blockquote>
+      <blockquote><div class="stars" aria-hidden="true">★★★★★</div><p>Precios muy buenos para la calidad de la ropa. Siempre hay novedades y los talles están bien surtidos.</p><cite>Cliente de Caballito</cite></blockquote>
+      <blockquote><div class="stars" aria-hidden="true">★★★★★</div><p>Local prolijo y atención personalizada. Salí con look completo y a muy buen precio. Recomendable.</p><cite>Cliente de Caballito</cite></blockquote>
+    </div>
+    <a class="btn sec" id="resBtn" href="#" target="_blank" rel="noopener">Leer todas las reseñas en Google</a>
+  </div>
+</section>
+
+<section class="consultor" id="consultor">
+  <div class="wrap">
+    <div>
+      <div class="head">
+        <h2>Consultá stock y talles</h2>
+        <p>Completá los datos y te abrimos WhatsApp con el mensaje listo. El equipo de Bronx Caballito te responde ahí mismo.</p>
+      </div>
+      <ul class="pasos">
+        <li><strong>Contanos qué buscás</strong>Categoría, talle y, si querés, color.</li>
+        <li><strong>Enviá por WhatsApp</strong>El mensaje sale armado, solo tocás enviar.</li>
+        <li><strong>Pasá a retirar</strong>Te confirmamos si está disponible para hoy.</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <label>Tu nombre (opcional)
+        <input type="text" id="nombre" autocomplete="given-name" placeholder="Ej: Lucía">
+      </label>
+      <label>Categoría o prenda
+        <select id="categoria" required></select>
+      </label>
+      <fieldset style="border:0">
+        <legend style="font-weight:600;font-size:.95rem;margin-bottom:.4rem">Talle aproximado</legend>
+        <div class="talles" id="talles"></div>
+      </fieldset>
+      <label>Consulta puntual (opcional)
+        <textarea id="consulta" placeholder="Ej: busco jean negro, ¿hay para retirar hoy?"></textarea>
+      </label>
+      <div class="error" id="error" role="alert"></div>
+      <button class="btn wa" type="submit">Consultar disponibilidad por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3 id="fNombre"></h3>
+        <p id="fDir"></p>
+        <div class="cta">
+          <a class="btn" id="fMaps" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn wa" id="fWa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <h3>Horarios</h3>
+        <p id="fHor"></p>
+        <p style="margin-top:.6rem"><span class="badge" id="estado2" style="background:var(--tinta);color:var(--papel)"></span></p>
+      </div>
+      <div>
+        <h3>Medios de pago</h3>
+        <div class="pagos"><span>Crédito</span><span>Débito</span><span>Pagos sin contacto</span></div>
+      </div>
+    </div>
+    <p class="legal">© <span id="anio"></span> <span id="fLegal"></span>. Stock y precios sujetos a disponibilidad.</p>
+  </div>
+</footer>
+
+<a class="btn wa fab" id="fab" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const CONFIG = {
+  nombreLocal: "Bronx Caballito",
+  direccion: "Av. Acoyte 619, Caballito, CABA",
+  whatsapp: "5491132386571",
+  catalogoWhatsAppUrl: "https://wa.me/c/5491132386571",
+  horarios: {
+    texto: "Lunes a Sábados de 09:45 a 13:45 hs y de 15:30 a 19:45 hs",
+    mananaApertura: 9.75,
+    mananaCierre: 13.75,
+    tardeApertura: 15.5,
+    tardeCierre: 19.75
+  },
+  mapsUrl: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJR0L632rKvJURigxD36QLI48",
+  resenasUrl: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJR0L632rKvJURigxD36QLI48",
+  categorias: [
+    { id: "hombre", nombre: "Indumentaria Masculina", descripcion: "Remeras, camisas, jeans, buzos y camperas de temporada con calce moderno." },
+    { id: "mujer", nombre: "Indumentaria Femenina", descripcion: "Prendas urbanas, blusas, pantalones, abrigos y básicos versátiles para todos los días." },
+    { id: "urbano", nombre: "Básicos y Denim", descripcion: "Jeans de excelente calidad, joggers y prendas esenciales combinables." },
+    { id: "temporada", nombre: "Nueva Colección", descripcion: "Ingresos semanales en colores y cortes de tendencia en nuestro local de Av. Acoyte." }
+  ]
+};
+
+const $ = id => document.getElementById(id);
+const waBase = `https://wa.me/${CONFIG.whatsapp}`;
+const waLink = txt => `${waBase}?text=${encodeURIComponent(txt)}`;
+
+/* Textos y enlaces desde CONFIG */
+document.title = `${CONFIG.nombreLocal} · Indumentaria urbana en ${CONFIG.direccion.split(",")[0]}`;
+$("logo").innerHTML = CONFIG.nombreLocal.replace(/^(\S+)/, "<span>$1</span>");
+$("dirTop").textContent = "📍 " + CONFIG.direccion; $("dirTop").href = CONFIG.mapsUrl;
+$("horTop").textContent = CONFIG.horarios.texto;
+$("resTop").href = CONFIG.resenasUrl; $("resBtn").href = CONFIG.resenasUrl;
+$("heroDir").textContent = CONFIG.direccion;
+$("heroCat").href = CONFIG.catalogoWhatsAppUrl;
+const hello = waLink(`Hola ${CONFIG.nombreLocal}! Quiero hacer una consulta.`);
+["navWa","fWa","fab"].forEach(i => $(i).href = hello);
+$("fNombre").textContent = CONFIG.nombreLocal;
+$("fDir").textContent = CONFIG.direccion;
+$("fMaps").href = CONFIG.mapsUrl;
+$("fHor").textContent = CONFIG.horarios.texto;
+$("fLegal").textContent = CONFIG.nombreLocal;
+$("anio").textContent = new Date().getFullYear();
+
+/* Badge abierto/cerrado (hora de Buenos Aires) */
+function estadoLocal() {
+  const p = new Intl.DateTimeFormat("en-US", { timeZone: "America/Argentina/Buenos_Aires", weekday: "short", hour: "numeric", minute: "numeric", hour12: false }).formatToParts(new Date());
+  const g = t => p.find(x => x.type === t).value;
+  const dia = g("weekday"), h = (parseInt(g("hour")) % 24) + parseInt(g("minute")) / 60;
+  const H = CONFIG.horarios;
+  const lunASab = dia !== "Sun";
+  const abierto = lunASab && ((h >= H.mananaApertura && h < H.mananaCierre) || (h >= H.tardeApertura && h < H.tardeCierre));
+  return abierto;
+}
+function pintarEstado() {
+  const a = estadoLocal();
+  const t = a ? "🟢 Abierto ahora" : "🔴 Cerrado";
+  $("estado").textContent = t; $("estado2").textContent = t;
+}
+pintarEstado(); setInterval(pintarEstado, 60000);
+
+/* Categorías */
+const pagos = '<div class="pagos"><span>Crédito</span><span>Débito</span><span>Pagos sin contacto</span></div>';
+$("categorias").innerHTML = CONFIG.categorias.map(c => `
+  <article class="card">
+    <h3>${c.nombre}</h3>
+    <p>${c.descripcion}</p>
+    ${pagos}
+    <a class="btn sec" target="_blank" rel="noopener" href="${waLink(`Hola ${CONFIG.nombreLocal}! Quiero consultar por la línea "${c.nombre}". ¿Qué tienen disponible?`)}">Consultar por WhatsApp</a>
+  </article>`).join("");
+
+/* Consultor */
+$("categoria").innerHTML = '<option value="">Elegí una opción</option>' +
+  CONFIG.categorias.map(c => `<option value="${c.id}">${c.nombre}</option>`).join("");
+const talles = ["S","M","L","XL","XXL","Necesito asesoramiento de talle"];
+$("talles").innerHTML = talles.map((t,i) => `
+  <label><input type="radio" name="talle" value="${t}" ${i===1?"checked":""}><span class="${t.length>3?"largo":""}">${t}</span></label>`).join("");
+
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const nombre = $("nombre").value.trim();
+  const cat = CONFIG.categorias.find(c => c.id === $("categoria").value);
+  const talle = document.querySelector('input[name="talle"]:checked').value;
+  const consulta = $("consulta").value.trim();
+  if (!cat) { $("error").textContent = "Elegí una categoría o prenda."; $("categoria").focus(); return; }
+  $("error").textContent = "";
+  const mensaje = [
+    `Hola ${CONFIG.nombreLocal}! 👋`,
+    nombre ? `Soy ${nombre} y quiero consultar disponibilidad.` : `Quiero consultar disponibilidad.`,
+    ``,
+    `• Categoría: ${cat.nombre}`,
+    `• Talle: ${talle}`,
+    consulta ? `• Nota: ${consulta}` : null,
+    ``,
+    `¡Gracias!`
+  ].filter(l => l !== null).join("\n");
+  window.open('https://api.whatsapp.com/send?phone=' + CONFIG.whatsapp + '&text=' + encodeURIComponent(mensaje), '_blank');
+});
+</script>
+</body>
+</html>
